@@ -1,7 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
+Archive.org
+Audiojungle
 Championat
 Chatujme.cz
 Codolio
@@ -13,6 +16,8 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
