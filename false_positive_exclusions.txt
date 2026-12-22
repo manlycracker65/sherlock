@@ -1,16 +1,17 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
+Blogger
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
-HackerRank
+GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -31,7 +32,6 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
