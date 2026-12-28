@@ -1,19 +1,18 @@
-APClips
 Airliners
 AniWorld
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -22,9 +21,7 @@ Memrise
 Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -34,7 +31,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
 Trakt
 TryHackMe
 Velomania
@@ -50,4 +46,3 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
-xHamster
